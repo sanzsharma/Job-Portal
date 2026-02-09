@@ -1,0 +1,38 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #ded5eb;
+}
+
+.job-card {
+  background: rgb(241, 239, 250);
+  padding: 15px;
+  margin: 10px 0;
+  border-radius: 6px;
+}
+
+.modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.4);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.modal-content {
+  background: rgb(248, 239, 239);
+  padding: 20px;
+  border-radius: 6px;
+}
+
+.skill {
+  margin-right: 5px;
+  padding: 4px 8px;
+  background: #e1dede;
+  border-radius: 10px;
+}
+
+.success {
+  color: green;
+  margin-top: 20px;
+}
